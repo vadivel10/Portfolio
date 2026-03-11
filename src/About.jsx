@@ -4,7 +4,7 @@ function About(){
         <>
         <div className="flex flex-col  mt-2 p-5 w-11/12 mx-auto border-b-2">
             {/* <h6 className="font-bold ">Get To Know More</h6> */}
-            <h1 className="text-7xl font-bold">About Me</h1>
+            <h1 className=" text-5xl md:text-7xl font-bold">About Me</h1>
         </div>
         <div className="flex flex-col p-5 gap-3 md:flex-row md:flex-grow ">
             <div className="">
